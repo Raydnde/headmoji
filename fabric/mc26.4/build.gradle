@@ -1,0 +1,19 @@
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+ext.minecraftRange = '>=26.4-'
+ext.javaVersion = 25
+ext.sharedWith = ['from26.1']
+ext.extraMixins = ['CommandBoxAccessor', 'PlayerChatMixin']
+
+dependencies {
+	minecraft 'com.mojang:minecraft:26.4'
+	implementation "net.fabricmc:fabric-loader:${loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_26_4}"
+	implementation include('me.lucko:fabric-permissions-api:0.7.2')
+}
+
+apply from: rootProject.file('fabric/common.gradle')
+
+jar.archiveFileName = "headmoji-fabric-mc26.4-${project.version}.jar"

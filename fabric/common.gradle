@@ -1,0 +1,39 @@
+// Shared by the Fabric jars. The code in fabric/src is the same for every Minecraft version, before26.4 and from26.1 for some.
+sourceSets.main {
+	java.srcDir rootProject.file('fabric/src/main/java')
+	resources.srcDir rootProject.file('fabric/src/main/resources')
+	project.ext.sharedWith.each { java.srcDir rootProject.file("fabric/$it/src/main/java") }
+}
+
+dependencies {
+	compileOnly project(':core')
+	compileOnly 'org.jspecify:jspecify:1.0.0'
+	// Bundled: neither Minecraft nor Fabric API has them.
+	["net.kyori:adventure-api:${adventure}", "net.kyori:adventure-key:${adventure}",
+	 "net.kyori:adventure-text-minimessage:${adventure}", "net.kyori:adventure-text-serializer-gson:${adventure}",
+	 "net.kyori:adventure-text-serializer-json:${adventure}", "net.kyori:adventure-text-serializer-commons:${adventure}",
+	 'net.kyori:examination-api:1.3.0', 'net.kyori:examination-string:1.3.0', 'net.kyori:option:1.1.0',
+	 "org.yaml:snakeyaml:${snakeyaml}"].each { lib ->
+		implementation(lib) { transitive = false }
+		include lib
+	}
+}
+
+processResources {
+	def props = ['version': project.version, 'minecraft': project.ext.minecraftRange, 'java': project.ext.javaVersion,
+				 'mixins': project.ext.extraMixins.collect { ", \"$it\"" }.join('')]
+	inputs.properties props
+	filesMatching('fabric.mod.json') { expand props }
+	filesMatching('headmoji.mixins.json') { expand props }
+}
+
+jar {
+	dependsOn ':core:jar'
+	from { zipTree(project(':core').tasks.jar.archiveFile) }
+	from rootProject.file('LICENSE')
+	from rootProject.file('THIRD-PARTY.txt')
+	exclude 'META-INF/MANIFEST.MF'
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+tasks.withType(JavaCompile).configureEach { options.release = project.ext.javaVersion }

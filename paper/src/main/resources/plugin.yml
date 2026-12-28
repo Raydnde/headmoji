@@ -1,0 +1,20 @@
+name: Headmoji
+version: '${version}'
+main: dev.headmoji.paper.HeadmojiPlugin
+description: Custom emojis in chat, tab list, scoreboards, titles, holograms and menus, without a resource pack.
+author: Raydnde
+website: https://github.com/Raydnde/headmoji
+api-version: '1.21.11'
+folia-supported: true
+softdepend: [PlaceholderAPI]
+
+permissions:
+  headmoji.use:
+    description: Use emojis in chat and open /emoji
+    default: true
+  headmoji.admin:
+    description: Use every emoji, manage packs with /headmoji
+    default: op
+  headmoji.bypass.limits:
+    description: No limit on emojis per message and per time
+    default: op

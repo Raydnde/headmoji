@@ -1,0 +1,19 @@
+pluginManagement {
+	repositories {
+		maven { url = 'https://maven.fabricmc.net/' }
+		gradlePluginPortal()
+		mavenCentral()
+	}
+	plugins {
+		id 'net.fabricmc.fabric-loom' version "${loom_version}"
+		id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	}
+}
+
+rootProject.name = 'headmoji'
+
+include 'core', 'paper'
+include 'fabric-1.21.11', 'fabric-26.1', 'fabric-26.4'
+project(':fabric-1.21.11').projectDir = file('fabric/mc1.21.11')
+project(':fabric-26.1').projectDir = file('fabric/mc26.1')
+project(':fabric-26.4').projectDir = file('fabric/mc26.4')

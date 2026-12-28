@@ -1,0 +1,55 @@
+name: Items
+description: Tools, treasure and food
+icon: item/diamond
+version: 2
+order: 5
+restricted: false
+hidden: false
+emojis:
+  diamond: item/diamond
+  emerald: item/emerald
+  gold: item/gold_ingot
+  iron: item/iron_ingot
+  netherite: item/netherite_ingot
+  redstone: item/redstone
+  coal: item/coal
+  lapis: item/lapis_lazuli
+  amethyst: item/amethyst_shard
+  star: item/nether_star
+  totem: item/totem_of_undying
+  sword: item/diamond_sword
+  pickaxe: item/diamond_pickaxe
+  axe: item/diamond_axe
+  shovel: item/diamond_shovel
+  bow: item/bow
+  trident: item/trident
+  mace: item/mace
+  elytra: item/elytra
+  rocket: item/firework_rocket
+  pearl: item/ender_pearl
+  eye: item/ender_eye
+  fire: block/fire_0
+  snowball: item/snowball
+  slime: item/slime_ball
+  bone: item/bone
+  egg: item/egg
+  feather: item/feather
+  book: item/book
+  map: item/filled_map
+  key: item/trial_key
+  bell: item/bell
+  cake: item/cake
+  cookie: item/cookie
+  apple: item/apple
+  golden_apple: item/golden_apple
+  bread: item/bread
+  steak: item/cooked_beef
+  carrot: item/carrot
+  melon: item/melon_slice
+  potion: item/experience_bottle
+  milk: item/milk_bucket
+  water: item/water_bucket
+  lava: item/lava_bucket
+  tnt: block/tnt_side
+  music: item/music_disc_cat
+  name_tag: item/name_tag

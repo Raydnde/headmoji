@@ -1,0 +1,26 @@
+name: Effects
+description: Potion effects
+icon: item/potion
+version: 2
+order: 6
+restricted: false
+hidden: false
+emojis:
+  speed: gui/mob_effect/speed
+  slowness: gui/mob_effect/slowness
+  haste: gui/mob_effect/haste
+  strength: gui/mob_effect/strength
+  weakness: gui/mob_effect/weakness
+  jump: gui/mob_effect/jump_boost
+  regeneration: gui/mob_effect/regeneration
+  resistance: gui/mob_effect/resistance
+  fire_resistance: gui/mob_effect/fire_resistance
+  water_breathing: gui/mob_effect/water_breathing
+  invisibility: gui/mob_effect/invisibility
+  night_vision: gui/mob_effect/night_vision
+  blindness: gui/mob_effect/blindness
+  poison: gui/mob_effect/poison
+  wither: gui/mob_effect/wither
+  levitation: gui/mob_effect/levitation
+  luck: gui/mob_effect/luck
+  glowing: gui/mob_effect/glowing

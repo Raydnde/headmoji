@@ -1,0 +1,83 @@
+# Emojis made of sprites every client has. "code sprite"; without a sprite it is item/<code>.
+
+== hearts
+heart gui/hud/heart/full
+half_heart gui/hud/heart/half
+broken_heart gui/hud/heart/container
+gold_heart gui/hud/heart/absorbing_full
+green_heart gui/hud/heart/poisoned_full
+black_heart gui/hud/heart/withered_full
+blue_heart gui/hud/heart/frozen_full
+hardcore_heart gui/hud/heart/hardcore_full
+hunger gui/hud/food_full
+armor gui/hud/armor_full
+bubble gui/hud/air
+
+== items
+diamond
+emerald
+gold item/gold_ingot
+iron item/iron_ingot
+netherite item/netherite_ingot
+redstone
+coal
+lapis item/lapis_lazuli
+amethyst item/amethyst_shard
+star item/nether_star
+totem item/totem_of_undying
+sword item/diamond_sword
+pickaxe item/diamond_pickaxe
+axe item/diamond_axe
+shovel item/diamond_shovel
+bow
+trident
+mace
+elytra
+rocket item/firework_rocket
+pearl item/ender_pearl
+eye item/ender_eye
+fire block/fire_0
+snowball
+slime item/slime_ball
+bone
+egg
+feather
+book
+map item/filled_map
+key item/trial_key
+bell
+cake
+cookie
+apple
+golden_apple
+bread
+steak item/cooked_beef
+carrot
+melon item/melon_slice
+potion item/experience_bottle
+milk item/milk_bucket
+water item/water_bucket
+lava item/lava_bucket
+tnt block/tnt_side
+music item/music_disc_cat
+name_tag
+
+== effects
+speed gui/mob_effect/speed
+slowness gui/mob_effect/slowness
+haste gui/mob_effect/haste
+strength gui/mob_effect/strength
+weakness gui/mob_effect/weakness
+jump gui/mob_effect/jump_boost
+regeneration gui/mob_effect/regeneration
+resistance gui/mob_effect/resistance
+fire_resistance gui/mob_effect/fire_resistance
+water_breathing gui/mob_effect/water_breathing
+invisibility gui/mob_effect/invisibility
+night_vision gui/mob_effect/night_vision
+blindness gui/mob_effect/blindness
+poison gui/mob_effect/poison
+wither gui/mob_effect/wither
+levitation gui/mob_effect/levitation
+luck gui/mob_effect/luck
+glowing gui/mob_effect/glowing

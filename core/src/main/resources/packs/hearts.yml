@@ -1,0 +1,19 @@
+name: Hearts
+description: The hearts of the game's HUD
+icon: item/red_dye
+version: 2
+order: 2
+restricted: false
+hidden: false
+emojis:
+  heart: gui/hud/heart/full
+  half_heart: gui/hud/heart/half
+  broken_heart: gui/hud/heart/container
+  gold_heart: gui/hud/heart/absorbing_full
+  green_heart: gui/hud/heart/poisoned_full
+  black_heart: gui/hud/heart/withered_full
+  blue_heart: gui/hud/heart/frozen_full
+  hardcore_heart: gui/hud/heart/hardcore_full
+  hunger: gui/hud/food_full
+  armor: gui/hud/armor_full
+  bubble: gui/hud/air

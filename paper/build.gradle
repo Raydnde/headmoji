@@ -1,0 +1,33 @@
+repositories {
+	maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+	maven { url = 'https://repo.extendedclip.com/releases/' }
+}
+
+dependencies {
+	compileOnly project(':core')
+	compileOnly "io.papermc.paper:paper-api:${paper_api}"
+	compileOnly('me.clip:placeholderapi:2.12.3') { transitive = false }
+	compileOnly 'io.netty:netty-transport:4.2.7.Final'
+	compileOnly('com.mojang:datafixerupper:9.0.19') { transitive = false }
+}
+
+java {
+	toolchain.languageVersion = null
+}
+
+processResources {
+	def version = project.version
+	inputs.property 'version', version
+	filesMatching('plugin.yml') { expand 'version': version }
+}
+
+jar {
+	dependsOn ':core:jar'
+	from { zipTree(project(':core').tasks.jar.archiveFile) }
+	from rootProject.file('LICENSE')
+	exclude 'META-INF/MANIFEST.MF'
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+	archiveFileName = "headmoji-paper-${project.version}.jar"
+	// The names used by reflection are Mojang's: tells Paper there is nothing to remap.
+	manifest.attributes 'paperweight-mappings-namespace': 'mojang'
+}

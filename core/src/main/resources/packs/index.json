@@ -1,0 +1,58 @@
+{
+ "packs": [
+  {
+   "id": "faces",
+   "name": "Faces",
+   "description": "Smileys for every mood",
+   "version": 2,
+   "emojis": 37,
+   "icon": "768054cadf2eb785f6f9b22f4c8ea8d6f5e86ba4f9c3b71b736928a00c183614",
+   "file": "faces.yml"
+  },
+  {
+   "id": "hearts",
+   "name": "Hearts",
+   "description": "The hearts of the game's HUD",
+   "version": 2,
+   "emojis": 11,
+   "icon": "item/red_dye",
+   "file": "hearts.yml"
+  },
+  {
+   "id": "creatures",
+   "name": "Creatures",
+   "description": "Animals, monsters and other characters",
+   "version": 2,
+   "emojis": 13,
+   "icon": "a0ee039929604a46066fabdaff0afc98dfa43becbc30f22f6c25726a2e765bba",
+   "file": "creatures.yml"
+  },
+  {
+   "id": "symbols",
+   "name": "Symbols",
+   "description": "Signs and arrows",
+   "version": 2,
+   "emojis": 9,
+   "icon": "21ba2bcc17bcf2e0b8e7f45cda52b074a1a28076b24c42d9072e0fed47f3e13a",
+   "file": "symbols.yml"
+  },
+  {
+   "id": "items",
+   "name": "Items",
+   "description": "Tools, treasure and food",
+   "version": 2,
+   "emojis": 47,
+   "icon": "item/diamond",
+   "file": "items.yml"
+  },
+  {
+   "id": "effects",
+   "name": "Effects",
+   "description": "Potion effects",
+   "version": 2,
+   "emojis": 18,
+   "icon": "item/potion",
+   "file": "effects.yml"
+  }
+ ]
+}

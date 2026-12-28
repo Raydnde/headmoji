@@ -1,0 +1,20 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap'
+}
+
+ext.minecraftRange = '~1.21.11'
+ext.javaVersion = 21
+ext.sharedWith = ['before26.4']
+ext.extraMixins = ['ObjectInfoMixin']
+
+dependencies {
+	minecraft 'com.mojang:minecraft:1.21.11'
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_1_21_11}"
+	modImplementation include('me.lucko:fabric-permissions-api:0.6.1')
+}
+
+apply from: rootProject.file('fabric/common.gradle')
+
+remapJar.archiveFileName = "headmoji-fabric-mc1.21.11-${project.version}.jar"

@@ -1,0 +1,99 @@
+# Headmoji. Apply changes with /headmoji reload. Anything you delete here falls back to its default.
+
+chat:
+  # Turn :code: into emojis in chat, /msg, /me, /say...
+  emojis: true
+  # :PlayerName: becomes the head of a player who is online.
+  player-heads: true
+  # Tab completes :codes: in chat and in commands that take a message.
+  tab-completion: true
+  # Commands of other plugins and mods whose text may contain :codes:. (The game's own are always covered.)
+  commands: [msg, tell, w, whisper, m, pm, dm, message, r, reply, me, mail, broadcast, bc, announce, ac, sc, staffchat, party, clan, guild]
+
+limits:
+  # Most emojis in one message; the rest stays text. 0 = no limit.
+  per-message: 10
+  # Most emojis of one player within some seconds. emojis: 0 = no limit.
+  rate:
+    emojis: 0
+    seconds: 60
+
+menu-sounds: true
+
+browser:
+  # URL of an index.json with more packs for /headmoji browse. Empty: only the packs that come with Headmoji.
+  index: ""
+
+# MiniMessage: https://docs.papermc.io/adventure/minimessage/format/
+messages:
+  players-only: "<red>Only players can do that."
+  failed: "<red>That did not work: <reason>"
+  cancelled: "<yellow>Cancelled."
+  reloaded: "<green>Reloaded: <packs> packs, <emojis> emojis."
+  locked: "<red>You have not unlocked <pack>."
+  nothing-found: "<red>No emoji matches <query>."
+  favorite-added: "<green><emoji> is a favourite now."
+  favorite-removed: "<yellow><emoji> is no longer a favourite."
+  pack-created: "<green>Created the pack <pack>."
+  pack-deleted: "<yellow>Deleted the pack <pack>."
+  pack-exists: "<red>There is already a pack <pack>."
+  pack-unknown: "<red>There is no pack <pack>."
+  pack-bad-name: "<red>A name needs a letter or digit and at most 32 characters."
+  pack-installed: "<green>Installed <pack>: <emojis> emojis."
+  emoji-added: "<green>Added <emoji> <code> to <pack>."
+  emoji-exists: "<red><code> already exists in <pack>."
+  emoji-removed: "<yellow>Removed <code> from <pack>."
+  emoji-unknown: "<red>There is no emoji <code>."
+  emoji-no-overlay: "<red><code> is a sprite. Only heads have an overlay layer."
+  emoji-bad-code: "<red>A code is 1 to 32 of a-z 0-9 _ + -"
+  emoji-bad-texture: "<red>That is no texture. Use a texture hash, a textures.minecraft.net link, the Base64 value of a head, or a sprite like item/diamond."
+  ask-pack-name: "<yellow>Type the name in chat, or <white>cancel</white>."
+  ask-code: "<yellow>Type the code in chat, for example <white>smile</white> for :smile:, or <white>cancel</white>."
+  ask-texture: "<yellow>Now paste the texture for <white><code></white>: a texture hash, a textures.minecraft.net link, the Base64 value of a head, or a sprite like <white>item/diamond</white>."
+  ask-search: "<yellow>Type what to search for in chat, or <white>cancel</white>."
+
+  menu-title: "Emojis"
+  menu-favorites: "Favourites"
+  menu-search: "Search: <query>"
+  menu-admin: "Emoji packs"
+  menu-browser: "Pack browser"
+  menu-settings: "Settings: <pack>"
+  menu-confirm: "Delete <name>?"
+  back: "<gray>Back"
+  previous: "<gray>Previous page"
+  next: "<gray>Next page"
+  search: "<aqua>Search"
+  favorites: "<gold>Favourites"
+  favorites-empty: "<gray>Right-click an emoji to add it here"
+  emoji-count: "<gray><count> emojis"
+  pack-locked: "<red>Locked"
+  hint-send: "<gray>Click: send in chat"
+  hint-favorite: "<gray>Right-click: add to favourites"
+  hint-unfavorite: "<gray>Right-click: remove from favourites"
+  hint-open: "<gray>Click: open"
+  hint-settings: "<gray>Shift-click: settings"
+  hint-hat: "<gray>Click: overlay layer <state>"
+  hint-delete: "<gray>Right-click: delete"
+  hint-install: "<gray>Click: install"
+  hint-update: "<green>Click: update"
+  hint-reinstall: "<gray>Click: install again"
+  hint-uninstall: "<gray>Right-click: uninstall"
+  installed: "<green>Installed"
+  create-pack: "<green>New pack"
+  create-emoji: "<green>New emoji"
+  browse: "<aqua>Browse packs"
+  set-icon: "<yellow>Icon"
+  set-icon-hint: "<gray>Click here with an item to use it"
+  set-name: "<yellow>Rename"
+  set-access: "<yellow>Access: <state>"
+  set-access-hint: "<gray>Restricted packs need <permission>"
+  set-visible: "<yellow>Visibility: <state>"
+  set-visible-hint: "<gray>Only admins can use hidden packs"
+  delete: "<red>Delete"
+  keep: "<green>Keep"
+  state-everyone: "<green>everyone"
+  state-restricted: "<gold>restricted"
+  state-visible: "<green>visible"
+  state-hidden: "<gold>hidden"
+  state-on: "<green>on"
+  state-off: "<red>off"

@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "headmoji",
+	"version": "${version}",
+	"name": "Headmoji",
+	"description": "Custom emojis in chat, tab list, scoreboards, titles, holograms and menus, without a resource pack. Only the server needs it.",
+	"authors": ["Raydnde"],
+	"contact": {
+		"homepage": "https://github.com/Raydnde/headmoji",
+		"sources": "https://github.com/Raydnde/headmoji",
+		"issues": "https://github.com/Raydnde/headmoji/issues"
+	},
+	"license": "AGPL-3.0-or-later",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.headmoji.fabric.HeadmojiMod"]
+	},
+	"mixins": ["headmoji.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	}
+}
